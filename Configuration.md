@@ -47,12 +47,12 @@ The `Makefile` in the project root includes rules to encrypt and decrypt configu
 
 - Encrypt configuration files
 ```shell
-$ make conf_encrypt
+$ make config_encrypt
 ```
 
 - Decrypt configuration files
 ```shell
-$ make conf_decrypt
+$ make config_decrypt
 ```
 
 # Overriding Parameters
